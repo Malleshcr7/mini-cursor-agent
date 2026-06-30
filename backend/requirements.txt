@@ -1,0 +1,22 @@
+# Core
+fastapi[standard]>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.9
+
+# Agent
+openai-agents>=0.0.10
+
+# Vector Store
+chromadb>=0.5.0,<2.0.0
+
+# Docker Sandbox
+docker>=7.0.0
+
+# Storage
+aiosqlite>=0.20.0
+aiofiles>=24.1.0
+
+# Utilities
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
